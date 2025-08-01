@@ -25,3 +25,6 @@ print("Index of 30:", index_of_30)
 
 # Optional: Print the final list to see the result
 print("Final my_list:", my_list)
+
+print("Assignment complete!")
+
